@@ -16,6 +16,7 @@ Este proyecto digitaliza el libro de temas, permitiendo registrar clases y gesti
 - **MySQL** (base de datos)
 
 ## Estructura del proyecto
+```
 libro-de-temas/
 │
 ├── backend/
@@ -50,6 +51,7 @@ libro-de-temas/
         ├── context/
         ├── hooks/
         └── styles/
+```
 
 # Instalación del proyecto
 A continuación se detallan los pasos para instalar y ejecutar el backend y el frontend del sistema.
